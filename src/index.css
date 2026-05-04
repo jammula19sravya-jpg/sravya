@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;700;900&display=swap');
+
+  body {
+    background-color: #050505;
+    color: #f4f4f5; /* zinc-100 */
+  }
+}
+
+@layer utilities {
+  .text-neon-green {
+    text-shadow: 0 0 10px #22c55e, 0 0 20px #22c55e44;
+  }
+  .text-neon-pink {
+    text-shadow: 0 0 10px #ec4899, 0 0 20px #ec489944;
+  }
+  .bg-grid-green {
+    background-image: radial-gradient(#22c55e 0.5px, transparent 0.5px);
+    background-size: 24px 24px;
+  }
+}
